@@ -2,11 +2,13 @@
 
 Frozen review exhibit · 27 December 2026 · 3D Solutions LLC
 
-How little equipment could prepare enough useful components to justify a place in an existing yard? Reference the work on the bed (A) and against the fence (B). Track material position along X. The proposed stations would use those same references to position each cut and feature. Loss of reference leaves subsequent operations unresolved.
+How little equipment could prepare enough useful components to justify a place in an existing yard? Reference the work against the fixed fence (datum A) and on the fixed bed (datum B). Track material position along X. The proposed stations would use those same references to position each cut and feature. Loss of reference leaves subsequent operations unresolved.
 
 ![Left saw study with stock, outward cut projections and end contact](reach.svg)
 
 [Open the two-ended CAD study](reach.dxf). Units are millimetres. These lines represent reach questions, not a toolpath. The drawing uses the Revision G plan coordinates with an outward comparison on each end. It preserves the 1,778 × 304.8 × 25.4 mm stock, fence at Y = 0, saw axes at X = 26.75 and 1,043.25, feed centres at 367 and 703 and four lateral contacts at −300, 461, 609 and 1,370. The board extends toward negative Y.
+
+The larger illustrated arrangement includes two spot tools; the minimum supervised trial starts with one. The earlier approximately five-by-three-foot core target and the later 72-by-36-inch base study are separate candidate targets, not installation dimensions.
 
 ## What changes and what remains open
 
