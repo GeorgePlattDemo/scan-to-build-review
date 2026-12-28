@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 545"><title>D-001 H, plan study of the left station</title><rect width="1100" height="545" fill="#f8fafb"/>
+<text x="35" y="40" font-family="sans-serif" font-size="25" fill="#14334b">D-001   /   H     •     Left station, plan study     /     mm     •     Review only</text>
+<g clip-path="url(#local)"><rect x="86" y="95" width="590" height="304.8" fill="#edd4ad"/>
+<defs><clipPath id="local"><rect x="0" y="0" width="676" height="480"/></clipPath></defs>
+<line x1="86" y1="95" x2="1864" y2="95" stroke="#8b6136" stroke-width="2" />
+<line x1="1864" y1="95" x2="1864" y2="399.8" stroke="#8b6136" stroke-width="2" />
+<line x1="1864" y1="399.8" x2="86" y2="399.8" stroke="#8b6136" stroke-width="2" />
+<line x1="86" y1="399.8" x2="86" y2="95" stroke="#8b6136" stroke-width="2" />
+<line x1="65" y1="95" x2="1885" y2="95" stroke="#14334b" stroke-width="5" />
+<circle cx="140" cy="430.8" r="31" fill="#5f7990"/>
+<circle cx="901" cy="430.8" r="31" fill="#5f7990"/>
+<circle cx="1049" cy="430.8" r="31" fill="#5f7990"/>
+<circle cx="1810" cy="430.8" r="31" fill="#5f7990"/>
+<line x1="807" y1="95" x2="807" y2="399.8" stroke="#347ca5" stroke-width="3" stroke-dasharray="6 5"/>
+<line x1="1143" y1="95" x2="1143" y2="399.8" stroke="#347ca5" stroke-width="3" stroke-dasharray="6 5"/>
+<line x1="466.75" y1="95" x2="116.73214331265899" y2="445.01785668734107" stroke="#a23738" stroke-width="3" />
+<line x1="466.75" y1="95" x2="276.75" y2="424.0896534380867" stroke="#096d5b" stroke-width="12" />
+<line x1="466.75" y1="95" x2="364.75" y2="271.6691823720255" stroke="#d99519" stroke-width="7" />
+<line x1="1483.25" y1="95" x2="1833.267856687341" y2="445.01785668734107" stroke="#a23738" stroke-width="3" />
+<line x1="1483.25" y1="95" x2="1673.25" y2="424.0896534380867" stroke="#096d5b" stroke-width="12" />
+<line x1="1483.25" y1="95" x2="1585.25" y2="271.6691823720255" stroke="#d99519" stroke-width="7" />
+</g>
+<text x="480" y="80" font-family="sans-serif" font-size="19" fill="#14334b">Fence B   /   Y = 0</text>
+<text x="107" y="137" font-family="sans-serif" font-size="19" fill="#14334b">304.8 wide</text>
+<text x="465" y="125" font-family="sans-serif" font-size="19" fill="#14334b">Pivot X = 26.75</text>
+<text x="480" y="206" font-family="sans-serif" font-size="19" fill="#8a5300">204   G slot length</text>
+<text x="480" y="264" font-family="sans-serif" font-size="19" fill="#096d5b">380   H study extent</text>
+<text x="480" y="322" font-family="sans-serif" font-size="19" fill="#a23738">45° extension test</text>
+<text x="480" y="378" font-family="sans-serif" font-size="19" fill="#14334b">Near edge</text>
+<text x="42" y="489" font-family="sans-serif" font-size="19" fill="#14334b">End contact</text>
+<text x="253" y="465" font-family="sans-serif" font-size="19" fill="#14334b">30°</text>
+<text x="35" y="526" font-family="sans-serif" font-size="17" fill="#14334b">Outward projections only. The view crops the board. DXF includes both ends and the full stock outline.</text>
+</svg>

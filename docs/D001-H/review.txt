@@ -1,0 +1,5 @@
+_tire_ [367, 703]
+_plinth_ [26.75, 1043.25]
+_sidewheel_ [-300, 461, 609, 1370]
+Station coordinates and static board contact planes pass. No force or travel test.
+921 overlap pairs, 0 between groups

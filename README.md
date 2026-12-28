@@ -46,6 +46,8 @@ Each artifact establishes the terms or operating boundary used by the next one. 
 
 Item 9 is included for review convenience as a frozen documentary copy. Its Store facts and custody remain Store-owned; Review does not maintain or execute them.
 
+[First-build engineering exhibit](docs/D001-H/README.md) compares the Revision G record with the proposed H reach study. The digital proof remains separate from physical qualification.
+
 ## Running the proof layer
 
 The proof layer, item 8, is a single HTML review artifact. GitHub displays `.html` files as source, so it is best opened through the [rendered demonstration site](https://georgeplattdemo.github.io/scan-to-build-review/) or downloaded from this repository and opened locally in any modern browser.
