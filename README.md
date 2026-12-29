@@ -4,9 +4,9 @@
 
 <a href="https://georgeplattdemo.github.io/scan-to-build-review/"><kbd>▶ OPEN REVIEW DEMONSTRATION</kbd></a>
 &nbsp;
-<a href="https://georgeplattdemo.github.io/scan-to-build-system/system-build-current.html"><kbd>▶ OPEN CURRENT SYSTEM APP</kbd></a>
+<a href="https://system-candidate-production.up.railway.app/"><kbd>▶ OPEN CURRENT SYSTEM APP</kbd></a>
 
-**Current homes:** [Program — research / why](https://github.com/GeorgePlattDemo/3d-solutions-program) · [System — what the job means](https://github.com/GeorgePlattDemo/scan-to-build-system) · [Store — what this Store can provide](https://github.com/GeorgePlattDemo/scan-to-build-store)
+**Current homes:** [Program — research / why](https://github.com/GeorgePlattDemo/3d-solutions-program) · [System — what the job means](https://github.com/GeorgePlattDemo/new-system) · [Store — what this Store can provide](https://github.com/GeorgePlattDemo/store-zero)
 
 
 Public review artifact · simulation only · no live machine control · no production claim.
@@ -21,7 +21,7 @@ Together, Scan-to-Build and Home as a Twin test a broader proposition: that a pe
 
 Rendered demonstration site: https://georgeplattdemo.github.io/scan-to-build-review/
 
-The site contains the interactive demonstrations, verticals matrix, and windows worked proof. The documents below are the review package behind it.
+The site contains the original interactive demonstrations, verticals matrix, and windows worked proof. These browser prototypes remain frozen for architectural review; for the current owner-held home record and interactive testing, use [User-1](https://github.com/GeorgePlattDemo/user-1). The documents below are the review package behind it.
 
 ## Recommended review sequence
 
@@ -37,7 +37,7 @@ Each artifact establishes the terms or operating boundary used by the next one. 
 | 6 | [WorkPacket Examples](docs/WORKPACKET_EXAMPLES.md) | The concrete handoff: packets showing how the shared vocabulary travels, what the workflow evaluates, what gets refused or revised, what reaches the cell, and what returns. |
 | 7 | [Operational Roadmap](docs/OPERATIONAL_ROADMAP.md) | The operating sequence: record → packet → validation or refusal → material choice → routing → consent → browser-modeled execution report → outcome archive → export. |
 | 8 | [Executable Proof Layer](scan-to-build-executable-proof-layer.html) | The runnable proof: one offline browser artifact tying the architecture, ontologies, machine boundary, packets, and roadmap into visible gates and verification tests. |
-| 9 | [Project 1 digital manufacturing trail](docs/D001_Project1_Review.md) | A frozen copy of Store's accepted Project 1 review manuscript: one bounded definition through Store material/capability evaluation, modeled Q, virtual controller-oriented commands, and the explicit BLOCKED physical-release boundary. Canonical custody remains [Store](https://github.com/GeorgePlattDemo/scan-to-build-store/tree/main/docs/project-1-digital-trail). |
+| 9 | [Project 1 digital manufacturing trail](docs/D001_Project1_Review.md) | A frozen copy of Store's accepted Project 1 review manuscript: one bounded definition through Store material/capability evaluation, modeled Q, virtual controller-oriented commands, and the explicit BLOCKED physical-release boundary. Canonical custody remains [Store](https://github.com/GeorgePlattDemo/store-zero/tree/main/docs/project-1-digital-trail). |
 | 10 | [From Issued Claims to Applied Architecture](docs/ISSUED_CLAIMS_TO_APPLIED_ARCHITECTURE.md) | The issued foundation: a walkthrough of all 33 claims, the system, method, software, operator, commercial, and machine elements they assemble, their expression in the present package, and the boundary where the later governance layer begins. |
 | 11 | [Continuous Engineering](docs/CONTINUOUS_ENGINEERING.md) | The controlled improvement loop: refusal evidence, operator feedback, capability review, and bounded-cell growth without silently expanding the declared MachineEnvelope. |
 | 12 | [Institutional Study Layer](docs/INSTITUTIONAL_STUDY_LAYER.md) | The broader review surface: engineering, materials, AI, workforce, sustainability, data governance, finance, public interest, technology transfer, and pilot design. |
